@@ -6,11 +6,11 @@
 - Python Developer
 - I like to dive into challenging projects, create pleasant experiences and constantly learn new subjects
 - Currently studying Python for DataScience Machine Learning models. Also developing DataEngineering skills, like relational and dimentional database modeling.
-- You can contact me in my e-mail: <a href="mailto:matheusramosbi.13@gmail.com" target="_blank">matheusramosbi.13@gmail.com</a>
+- You can contact me in my e-mail: <a href="mailto:matheus.ramos13@gmail.com" target="_blank">matheus.ramos13@gmail.com</a>
 
 ### Also avaiable at: &nbsp;
 
-<a href="https://www.linkedin.com/in/matheus-ramos-amaral-00880314b/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=LinkedIn&logoColor=white" target="_blank"></a> &nbsp;
+<a href="https://www.linkedin.com/in/matheus-ramos-00880314b/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=LinkedIn&logoColor=white" target="_blank"></a> &nbsp;
 
 ### Languages, libraries and frameworks
 
@@ -48,6 +48,14 @@
   </div> -->
 </div>
 
+### Frequently used tools
+
+<div>
+  <img align="center" alt="Power Apps" height="30" width="30" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-Apps.svg"> &nbsp;
+  <img align="center" alt="Power Automate" height="30" width="30" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-Automate.svg"> &nbsp;
+  <img align="center" alt="Power BI" height="30" width="30" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg"> &nbsp;
+</div>
+
 ### Another skills
 
 <div>
@@ -71,7 +79,6 @@
   <!-- <img align="center" alt="tailwindCss" height="30" width="30" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/tailwindcss/tailwindcss-plain.svg"> &nbsp; -->
   <!-- <img align="center" alt="AWS" height="60" width="60" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"> &nbsp; -->
   <img align="center" alt="React" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"> &nbsp;
-  <img align="center" alt="aws" height="30" width="30" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"> &nbsp;
 </div>
 
 <!-- todo: colocar icone e nome das ferramentas no mesmo etilo de iccone -->
@@ -86,11 +93,11 @@
 - Desenvolvedor Python
 - Gosto de enfrentar desafios que me estimulem a estudar novos temas e me desenvolver pessoal e profissionalmente
 - Atualmente estudando Python para modelos de Machine Learning para DataScience. Desenvolvendo também habilidades de DataEnginnering como modelagem de bases de dados relacionais e dimensionais.
-- Você pode entrar em contato pelo e-mail: <a href="mailto:matheusramosbi.13@gmail.com" target="_blank">matheusramosbi.13@gmail.com</a>
+- Você pode entrar em contato pelo e-mail: <a href="mailto:matheus.ramos13@gmail.com" target="_blank">matheus.ramos13@gmail.com</a>
 
 ### Também estou disponível aqui:
 
-<a href="https://www.linkedin.com/in/matheus-ramos-amaral-00880314b/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=LinkedIn&logoColor=white" target="_blank"></a> &nbsp;
+<a href="https://www.linkedin.com/in/matheus-ramos-00880314b/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=LinkedIn&logoColor=white" target="_blank"></a> &nbsp;
 
 <!-- <a href="http://wa.me/5531984144884" target="blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Kaio Oliveira WhatsApp"/></a> &nbsp; -->
 <!-- <a href="https://imborba.web.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=Portfolio&logoColor=white" target="_blank"></a> &nbsp; -->
@@ -131,6 +138,14 @@
   </div> -->
 </div>
 
+### Ferramentas de uso constante
+
+<div>
+  <img align="center" alt="Power Apps" height="30" width="30" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-Apps.svg"> &nbsp;
+  <img align="center" alt="Power Automate" height="30" width="30" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-Automate.svg"> &nbsp;
+  <img align="center" alt="Power BI" height="30" width="30" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg"> &nbsp;
+</div>
+
 ### Outras ferramentas
 
 <div>
@@ -154,12 +169,4 @@
   <!-- <img align="center" alt="tailwindCss" height="30" width="30" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/tailwindcss/tailwindcss-plain.svg"> &nbsp; -->
   <!-- <img align="center" alt="AWS" height="60" width="60" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"> &nbsp; -->
   <img align="center" alt="React" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"> &nbsp;
-  <img align="center" alt="slack" height="30" width="30" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"> &nbsp;
-</div>
-
-<!-- todo: colocar icone e nome das ferramentas no mesmo etilo de iccone -->
-
-<div style="display: flex; align-items: center; margin-top: 40px">
-  <img style="margin-right: 12px"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramosmat&layout=compact&theme=dracula&locale=pt-br"/>
-  <img  src="https://github-readme-stats.vercel.app/api/?username=ramosmat&show_icons=true&theme=dracula&locale=pt-br">
 </div>
