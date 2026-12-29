@@ -20,7 +20,7 @@
     <img align="center" alt="CSS3" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"> &nbsp;
     <img align="center" alt="JavaScript" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"> &nbsp;
     <img align="center" alt="React" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"> &nbsp;
-    <img align="center" alt="tailwindCss" height="30" width="30" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/tailwindcss/tailwindcss-plain.svg"> &nbsp;
+    <img align="center" alt="TailwindCSS" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"> &nbsp;
     <span><b>JavaScript ES6, TypeScript, HTML5, CSS3, TailwindCSS</b> | API and web app interaction, structure and styling with responsiviness and reactiviness.</span>
   </div>
   <!-- <div style="box-sizing: border-box; padding-top: 8px; padding-bottom: 8px"> 
@@ -54,6 +54,9 @@
   <img align="center" alt="Power Apps" height="30" width="30" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-Apps.svg"> &nbsp;
   <img align="center" alt="Power Automate" height="30" width="30" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-Automate.svg"> &nbsp;
   <img align="center" alt="Power BI" height="30" width="30" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg"> &nbsp;
+  <img align="center" alt="Antigravity" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/antigravity/antigravity-original.svg"> &nbsp;
+  <img align="center" alt="GitHub" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"> &nbsp;
+  <img align="center" alt="GitLab" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg"> &nbsp;
 </div>
 
 ### Another skills
@@ -110,7 +113,7 @@
     <img align="center" alt="CSS3" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"> &nbsp;
     <img align="center" alt="JavaScript" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"> &nbsp;
     <img align="center" alt="React" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"> &nbsp;
-    <img align="center" alt="tailwindCss" height="30" width="30" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/tailwindcss/tailwindcss-plain.svg"> &nbsp;
+    <img align="center" alt="TailwindCSS" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"> &nbsp;
     <span><b>JavaScript ES6, TypeScript, HTML5, CSS3, TailwindCSS</b> | Interação com API, estruturação, estilização com responsividade e reatividade em aplicações web.</span>
   </div>
   <!-- <div style="box-sizing: border-box; padding-top: 8px; padding-bottom: 8px"> 
@@ -144,6 +147,9 @@
   <img align="center" alt="Power Apps" height="30" width="30" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-Apps.svg"> &nbsp;
   <img align="center" alt="Power Automate" height="30" width="30" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-Automate.svg"> &nbsp;
   <img align="center" alt="Power BI" height="30" width="30" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg"> &nbsp;
+  <img align="center" alt="Antigravity" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/antigravity/antigravity-original.svg"> &nbsp;
+  <img align="center" alt="GitHub" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"> &nbsp;
+  <img align="center" alt="GitLab" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg"> &nbsp;
 </div>
 
 ### Outras ferramentas
